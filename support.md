@@ -9,10 +9,10 @@ Need help with fitHer? Email **neosdevshelp@gmail.com** and we'll reply as soon 
 ### Common questions
 
 **How is my calorie target calculated?**
-Your maintenance calories are your body weight in kg × 30. The app subtracts a safe daily deficit based on how much you want to lose and in how many days, and splits it between food and exercise.
+Your maintenance calories are worked out with the Mifflin-St Jeor equation from your height, weight, age and activity level (or from your body weight in kg × 30, if you pick that in Settings → Calorie formula). The app subtracts a safe daily deficit based on how much you want to lose and in how many days, and splits it between food and exercise.
 
 **How do I change my goal or timeline?**
-On the Today screen, tap your plan card, or go to Settings → Goal & timeline.
+Settings → Goal & timeline.
 
 **How do I change my diet, cuisine or workout preferences?**
 Settings → Diet & workout preferences.

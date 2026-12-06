@@ -4,7 +4,7 @@ title: Health Advisory
 
 # Health Advisory
 
-**fitHer** · Last updated: November 11, 2026
+**fitHer** · Last updated: December 7, 2026
 
 ### 1. General wellness only
 
@@ -27,7 +27,7 @@ fitHer gives general nutrition and exercise guidance for healthy adults. It is n
 
 ### 4. How the numbers are worked out
 
-- Maintenance calories = your body weight in kg × 30 (you can switch to the Mifflin-St Jeor equation in Settings).
+- Maintenance calories are worked out with the Mifflin-St Jeor equation from your height, weight, age and activity level. You can switch to a simpler estimate, your body weight in kg × 30, in Settings → Calorie formula.
 - These are estimates. Your real needs may be higher or lower.
 
 ### 5. Stop and get help
