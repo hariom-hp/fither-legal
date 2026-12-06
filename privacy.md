@@ -4,7 +4,7 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**fitHer** · Last updated: November 11, 2026
+**fitHer** · Last updated: December 6, 2026
 
 This policy explains what fitHer ("the app", "we") does with your information. In short: you don't need an account, everything you enter stays on your iPhone, and we never see it.
 
@@ -15,7 +15,8 @@ To build your calorie target and your day-by-day diet and workout plan, the app 
 - Profile: age, height, current weight and goal weight.
 - Goal: how much you want to lose and in how many days.
 - Preferences: activity level, workout days, experience, focus areas, cuisine, diet type, allergies, foods to avoid, meals per day, wake-up and bed times.
-- Logs: meals you mark as eaten, foods you add, water, workouts and weigh-ins.
+- Cycle: how your cycle works for you (regular, irregular, hormonal birth control, no periods, or pregnant or breastfeeding), the date your last period started, and your usual cycle and period length.
+- Logs: meals you mark as eaten, foods you add, water, workouts, weigh-ins and how you feel each day.
 
 ### 2. Where it is stored
 
@@ -23,15 +24,16 @@ To build your calorie target and your day-by-day diet and workout plan, the app 
 - If you use iCloud Backup or back up your iPhone to a computer, this data is included in that backup. Apple handles those backups under Apple's privacy policy.
 - We do not run any servers. The app has no account system and does not send your data to us or to anyone else.
 
-### 3. Camera and photos
-
-- The app asks for the camera or your photo library only when you choose to scan a meal.
-- The photo is analysed on your iPhone with Apple's built-in Vision framework to estimate calories. It is not saved by the app and is never uploaded.
-
-### 4. Notifications
+### 3. Notifications
 
 - If you turn on the weekly weigh-in reminder, the app asks for permission to send notifications.
 - The reminder is scheduled on your iPhone. No data is sent anywhere to deliver it.
+
+### 4. Camera
+
+- Rep counting is optional. If you turn it on during a workout, the app asks for permission to use the front camera.
+- Apple's Vision framework reads each video frame on your iPhone to find body positions and count reps. Each frame is dropped right after it is read.
+- Video and photos are never recorded, saved or sent anywhere. You can turn camera access off at any time in iPhone Settings → fitHer → Camera.
 
 ### 5. Purchases
 
@@ -47,7 +49,7 @@ To build your calorie target and your day-by-day diet and workout plan, the app 
 
 ### 7. Health information
 
-The weight, food and workout data you enter is used only to calculate your plan inside the app. fitHer is not a medical service. See the Health Advisory in the app.
+The weight, cycle, food and workout data you enter is used only to calculate your plan inside the app. fitHer is not a medical service. See the Health Advisory in the app.
 
 ### 8. Children
 

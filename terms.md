@@ -4,7 +4,7 @@ title: Terms of Use
 
 # Terms of Use
 
-**fitHer** · Last updated: November 11, 2026
+**fitHer** · Last updated: December 6, 2026
 
 ### 1. Agreement
 
@@ -28,7 +28,8 @@ Exercise carries a risk of injury. You choose to follow the workouts at your own
 
 - fitHer Premium is an optional auto-renewing subscription. It unlocks the weekly grocery list for your plan. Your diet plan, workouts and tracking are free.
 - Plans: monthly or yearly. The price is shown in your local currency in the app before you buy.
-- Payment is charged to your Apple ID when you confirm the purchase.
+- Free trial: each plan starts with a 1-week free trial if your Apple ID hasn't had one for fitHer Premium before. The app shows the trial before you start it. One trial per Apple ID.
+- Payment is charged to your Apple ID when the free trial ends, or when you confirm the purchase if there is no trial. To avoid being charged, cancel at least 24 hours before the trial ends.
 - The subscription renews automatically unless you turn off auto-renew at least 24 hours before the end of the current period. Your Apple ID is charged for renewal within 24 hours before the period ends.
 - Manage or cancel in iPhone Settings → your name → Subscriptions. Cancelling stops the next renewal; you keep Premium until the end of the period you paid for.
 - Refunds are handled by Apple at https://reportaproblem.apple.com.
