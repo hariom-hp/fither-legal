@@ -24,7 +24,7 @@ iPhone Settings → your name → Subscriptions → fitHer → Cancel Subscripti
 Settings → Restore purchases, while signed in with the same Apple ID.
 
 **How do I delete my data?**
-Settings → Delete all my data. Your data is only stored on your iPhone.
+Settings → Delete all my data. Your plan and logs are only stored on your iPhone.
 
 ### Legal
 

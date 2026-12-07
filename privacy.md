@@ -4,9 +4,9 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**fitHer** · Last updated: December 6, 2026
+**fitHer** · Last updated: December 7, 2026
 
-This policy explains what fitHer ("the app", "we") does with your information. In short: you don't need an account, everything you enter stays on your iPhone, and we never see it.
+This policy explains what fitHer ("the app", "we") does with your information. In short: you don't need an account, everything you enter stays on your iPhone, and we never see it. The only thing that leaves your iPhone is your App Store purchase record, so the app knows whether you have Premium.
 
 ### 1. What the app stores
 
@@ -22,7 +22,7 @@ To build your calorie target and your day-by-day diet and workout plan, the app 
 
 - All of this is saved only on your iPhone, inside the app's private storage.
 - If you use iCloud Backup or back up your iPhone to a computer, this data is included in that backup. Apple handles those backups under Apple's privacy policy.
-- We do not run any servers. The app has no account system and does not send your data to us or to anyone else.
+- We do not run any servers. The app has no account system and does not send your profile, plan, cycle or logs to us or to anyone else.
 
 ### 3. Notifications
 
@@ -39,12 +39,13 @@ To build your calorie target and your day-by-day diet and workout plan, the app 
 
 - fitHer Premium is sold through Apple's App Store. Apple processes the payment.
 - We never receive your name, card details or billing address.
-- The app asks Apple's StoreKit whether you have an active subscription. This check happens between your iPhone and Apple.
+- To check whether you have Premium, the app uses RevenueCat, a subscription service. When the app opens, and when you buy or restore, it sends RevenueCat your App Store purchase record (which subscription, when it started and when it renews) with a random ID made on your iPhone. RevenueCat checks the record with Apple and tells the app whether Premium is active.
+- RevenueCat does not receive your name, email, health, cycle, food or workout data, and the random ID is not linked to who you are. We use the purchase records RevenueCat keeps to see how many people subscribe. RevenueCat's privacy policy: https://www.revenuecat.com/privacy
 
 ### 6. What we don't do
 
 - No advertising, no ad networks and no tracking across apps or websites.
-- No analytics or third-party SDKs that collect your data.
+- No analytics SDKs, and no third-party SDKs other than RevenueCat (purchase records only, as described above).
 - We never sell, rent or share your information. Your health and fitness data is never used for marketing.
 
 ### 7. Health information
@@ -59,7 +60,7 @@ fitHer is for adults aged 18 and over. The app does not create a weight-loss pla
 
 - You can change your details at any time in Settings.
 - To delete everything, go to Settings → Delete all my data. Deleting the app also removes all its data from your iPhone.
-- Because we don't collect or hold any of your data, there is nothing for us to export or delete on our side. You can still contact us with any privacy question.
+- Your profile, plan and logs never reach us, so there is nothing of that kind to export or delete on our side. To have the anonymous purchase record removed from RevenueCat, email us; you can still contact us with any privacy question.
 
 ### 10. Changes
 
